@@ -1,0 +1,2717 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "3103c9de-f1ba-4d51-8bfc-798df1c75e2f")
+	(paper "A4")
+	(title_block
+		(title "SBCwich")
+		(date "2025-02-10")
+		(rev "A")
+		(company "ModuCard System")
+		(comment 1 "Artem Horiunov")
+		(comment 2 "DESIGNED IN POLAND")
+	)
+	(lib_symbols
+		(symbol "Graphic:SYM_ESD_Large"
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(property "Reference" "#SYM"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "SYM_ESD_Large"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Footprint" ""
+				(at -0.127 -0.762 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at -0.127 -0.762 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "ESD warning/\"Do not touch\" symbol, large"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Sim.Enable" "0"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "symbol ESD"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SYM_ESD_Large_0_0"
+				(polyline
+					(pts
+						(xy -2.667 -0.762) (xy 4.318 -3.302)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.4826 -5.1308) (xy 5.3848 -5.1308) (xy 5.3848 -5.1054) (xy 5.334 -5.0546) (xy 5.2832 -4.953)
+						(xy 5.207 -4.826) (xy 5.0038 -4.4704) (xy 4.8768 -4.2672) (xy 4.7498 -4.0386) (xy 4.1402 -3.0226)
+						(xy 3.9878 -2.7432) (xy 3.5306 -1.9812) (xy 3.4036 -1.7526) (xy 3.2766 -1.5494) (xy 3.1496 -1.3716)
+						(xy 3.0734 -1.1938) (xy 2.9972 -1.0668) (xy 2.921 -0.9652) (xy 2.8956 -0.889) (xy 2.8448 -0.8382)
+						(xy 2.8194 -0.8636) (xy 2.7686 -0.889) (xy 2.5908 -1.0668) (xy 2.4892 -1.2192) (xy 2.4638 -1.3462)
+						(xy 2.413 -1.4224) (xy 2.3622 -1.5748) (xy 2.286 -1.7018) (xy 1.9812 -2.0066) (xy 1.8542 -2.1082)
+						(xy 1.7018 -2.2352) (xy 1.5494 -2.3368) (xy 1.397 -2.4638) (xy 1.2192 -2.5908) (xy 1.0668 -2.7178)
+						(xy 0.9144 -2.8194) (xy 0.8128 -2.8956) (xy 0.7112 -2.9464) (xy 0.6096 -3.0226) (xy 0.3556 -3.2258)
+						(xy 0.254 -3.3528) (xy 0.1524 -3.5052) (xy 0.0508 -3.683) (xy -0.0762 -3.8862) (xy -0.2286 -4.2672)
+						(xy -0.381 -4.572) (xy -0.5334 -4.7244) (xy -0.6096 -4.7752) (xy -0.635 -4.8006) (xy -0.8382 -4.8006)
+						(xy -0.9144 -4.7752) (xy -1.016 -4.6736) (xy -1.0668 -4.5212) (xy -1.1176 -4.3434) (xy -1.143 -4.1148)
+						(xy -1.143 -3.4544) (xy -1.0922 -3.2512) (xy -1.0414 -3.0734) (xy -0.9398 -2.921) (xy -0.8382 -2.794)
+						(xy -0.381 -2.3368) (xy -0.3048 -2.2352) (xy -0.2032 -1.9812) (xy -0.1778 -1.9304) (xy -0.1524 -1.8288)
+						(xy -0.127 -1.7526) (xy -0.127 -1.7272) (xy -0.2032 -1.651) (xy -0.254 -1.5748) (xy -0.3556 -1.524)
+						(xy -0.4318 -1.4478) (xy -0.508 -1.397) (xy -0.5588 -1.3462) (xy -0.6096 -1.3462) (xy -0.6604 -1.3716)
+						(xy -0.7366 -1.4224) (xy -0.8382 -1.4732) (xy -0.9652 -1.5494) (xy -1.0668 -1.6002) (xy -1.1684 -1.6764)
+						(xy -1.3208 -1.778) (xy -1.6002 -2.0574) (xy -1.778 -2.2606) (xy -1.7272 -2.3876) (xy -1.7018 -2.4384)
+						(xy -1.7018 -2.5146) (xy -1.6764 -2.5908) (xy -1.6764 -2.8702) (xy -1.7018 -2.9972) (xy -1.7272 -3.0734)
+						(xy -1.7272 -3.0988) (xy -1.7526 -3.1496) (xy -1.7018 -3.2512) (xy -1.651 -3.3274) (xy -1.651 -3.3528)
+						(xy -1.524 -3.6068) (xy -1.4478 -3.8608) (xy -1.4224 -4.1402) (xy -1.4224 -4.3434) (xy -1.4478 -4.4196)
+						(xy -1.4732 -4.4704) (xy -1.4986 -4.5466) (xy -1.5748 -4.6736) (xy -1.6764 -4.7498) (xy -1.778 -4.8006)
+						(xy -1.8796 -4.8006) (xy -1.9558 -4.7752) (xy -2.0066 -4.7244) (xy -2.0574 -4.6228) (xy -2.1336 -4.4958)
+						(xy -2.2098 -4.318) (xy -2.3114 -4.0894) (xy -2.413 -3.8354) (xy -2.5146 -3.5306) (xy -2.5146 -3.5052)
+						(xy -2.5654 -3.3528) (xy -2.6416 -3.2004) (xy -2.7432 -2.9464) (xy -2.7686 -2.921) (xy -2.8448 -2.6924)
+						(xy -2.8956 -2.4638) (xy -2.8956 -2.2606) (xy -2.8448 -2.032) (xy -2.7686 -1.8034) (xy -2.7178 -1.7018)
+						(xy -2.6162 -1.5494) (xy -2.5146 -1.3716) (xy -2.3622 -1.1938) (xy -2.2098 -0.9906) (xy -2.1082 -0.889)
+						(xy -1.9558 -0.635) (xy -1.8796 -0.5334) (xy -1.8542 -0.508) (xy -1.7272 -0.2794) (xy -1.6002 -0.1016)
+						(xy -1.4478 0.0508) (xy -1.3208 0.1524) (xy -1.1684 0.2032) (xy -1.1176 0.2286) (xy -0.9906 0.254)
+						(xy -0.8128 0.3048) (xy -0.5842 0.3302) (xy -0.3302 0.3556) (xy -0.0254 0.381) (xy 0.0254 0.381)
+						(xy 0.2794 0.4064) (xy 0.508 0.4318) (xy 0.6858 0.4318) (xy 0.8382 0.4572) (xy 0.9652 0.4826)
+						(xy 1.0668 0.508) (xy 1.1684 0.5588) (xy 1.2446 0.5842) (xy 1.3208 0.635) (xy 1.524 0.7874) (xy 1.7272 0.9906)
+						(xy 1.7272 1.0414) (xy 1.7018 1.0922) (xy 1.651 1.1684) (xy 1.6002 1.27) (xy 1.4986 1.4224) (xy 1.4224 1.6002)
+						(xy 1.1684 2.0066) (xy 1.0414 2.2352) (xy 0.6604 2.8702) (xy 0.508 3.0988) (xy 0.4064 3.302) (xy 0.3048 3.4544)
+						(xy 0.2286 3.5814) (xy 0.1524 3.683) (xy 0.1016 3.7592) (xy 0.0508 3.8608) (xy 0.0254 3.8862)
+						(xy -0.0508 3.8862) (xy -0.0508 3.8608) (xy -0.127 3.7846) (xy -0.1524 3.7338) (xy -0.2032 3.6576)
+						(xy -0.254 3.556) (xy -0.4064 3.302) (xy -0.508 3.1496) (xy -0.6096 2.9718) (xy -0.7366 2.7686)
+						(xy -1.0414 2.2606) (xy -1.2192 1.9558) (xy -1.4224 1.6256) (xy -1.8796 0.8636) (xy -2.1336 0.4064)
+						(xy -2.4384 -0.0762) (xy -2.7432 -0.6096) (xy -2.921 -0.889) (xy -3.429 -1.7526) (xy -3.6576 -2.159)
+						(xy -3.8862 -2.54) (xy -4.1148 -2.8956) (xy -4.318 -3.2512) (xy -4.5212 -3.5814) (xy -4.6736 -3.8862)
+						(xy -4.8514 -4.1402) (xy -4.9784 -4.3942) (xy -5.1054 -4.5974) (xy -5.2324 -4.7752) (xy -5.3594 -5.0292)
+						(xy -5.4102 -5.1054) (xy -5.4102 -5.1308) (xy -0.7112 -5.1308) (xy -0.0254 -5.1562) (xy 0.4826 -5.1308)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SYM_ESD_Large_0_1"
+				(polyline
+					(pts
+						(xy -5.334 -5.08) (xy 5.334 -5.08) (xy 0 3.81) (xy -5.334 -5.08)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+3V3"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+5V"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 97.79 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4382272a-0651-41fc-8723-46e42031ed83")
+	)
+	(junction
+		(at 148.59 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "60d51abb-c620-4e4d-883f-61e43990d2c0")
+	)
+	(junction
+		(at 104.14 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "75fe7549-2d6e-4157-b5e6-b73ea2984963")
+	)
+	(junction
+		(at 67.31 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d886d20b-3a31-4e38-80ee-d0326df454af")
+	)
+	(junction
+		(at 100.33 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ee9f1d33-9e4f-4791-899d-01a1d5c949fb")
+	)
+	(junction
+		(at 101.6 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f860d580-0453-47f4-87ce-9978c3ec512f")
+	)
+	(no_connect
+		(at 46.99 41.91)
+		(uuid "3d81376a-a0ca-4da3-b9ad-51ea991c4da2")
+	)
+	(no_connect
+		(at 46.99 45.72)
+		(uuid "6bff63d1-6aaf-440a-946c-b7346d04e964")
+	)
+	(no_connect
+		(at 46.99 49.53)
+		(uuid "75732655-8359-444d-b5ae-745edd4be0ac")
+	)
+	(no_connect
+		(at 193.04 93.98)
+		(uuid "845dfe76-3649-4102-87f6-a2029df5a7ab")
+	)
+	(wire
+		(pts
+			(xy 232.41 77.47) (xy 240.03 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0182c8be-b29e-41be-b709-4adcc9dfdc6c")
+	)
+	(wire
+		(pts
+			(xy 97.79 62.23) (xy 93.98 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d0bf6c6-b95e-4979-a42f-dab01bcf355f")
+	)
+	(wire
+		(pts
+			(xy 52.07 74.93) (xy 55.88 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d5e043c-b564-4316-b33f-7c93711e9fc8")
+	)
+	(wire
+		(pts
+			(xy 97.79 73.66) (xy 97.79 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e6959fb-0093-400f-ad1d-5f900d3e6877")
+	)
+	(wire
+		(pts
+			(xy 232.41 97.79) (xy 240.03 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15a6b40e-bae0-42d8-abc5-3026b800b8f4")
+	)
+	(wire
+		(pts
+			(xy 46.99 133.35) (xy 67.31 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19613402-fdb4-4d67-bc67-cede70105cc4")
+	)
+	(wire
+		(pts
+			(xy 101.6 147.32) (xy 101.6 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2322f0e6-7286-4ba9-beca-76f5194d8ddf")
+	)
+	(wire
+		(pts
+			(xy 182.88 125.73) (xy 182.88 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e3b745e-f702-4a32-ba2c-de4d76e6bcec")
+	)
+	(bus
+		(pts
+			(xy 109.22 58.42) (xy 102.87 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "331c6a7b-c378-4b96-9801-f2c430ff41c8")
+	)
+	(wire
+		(pts
+			(xy 97.79 137.16) (xy 101.6 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33b94d09-213c-421b-b78c-bc871e8645ad")
+	)
+	(wire
+		(pts
+			(xy 104.14 67.31) (xy 104.14 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "342789f2-9ada-49c6-88a1-e071ee92464a")
+	)
+	(wire
+		(pts
+			(xy 101.6 137.16) (xy 116.84 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38acee1c-7043-48a1-8a4f-7dddf1e085fb")
+	)
+	(wire
+		(pts
+			(xy 93.98 92.71) (xy 100.33 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43420347-7bab-4dfa-b5dd-9f586ce9ff07")
+	)
+	(bus
+		(pts
+			(xy 46.99 114.3) (xy 196.85 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d617022-2b7c-4fc9-8bb8-894272517f5c")
+	)
+	(bus
+		(pts
+			(xy 102.87 58.42) (xy 102.87 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50a46158-530a-412f-9d80-3ddce78ff7e1")
+	)
+	(wire
+		(pts
+			(xy 104.14 86.36) (xy 104.14 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50a48af4-17ea-4766-9432-42f7fa6a0eec")
+	)
+	(wire
+		(pts
+			(xy 274.32 129.54) (xy 279.4 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50de5aa6-7817-4257-abf4-5fdb8ff08ed1")
+	)
+	(bus
+		(pts
+			(xy 100.33 95.25) (xy 100.33 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "515e1ed6-b869-4fe0-bccf-f101d5c510ab")
+	)
+	(wire
+		(pts
+			(xy 196.85 69.85) (xy 185.42 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "516c6a9b-b9b7-436f-9149-5b81503ddc15")
+	)
+	(wire
+		(pts
+			(xy 109.22 67.31) (xy 104.14 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55161f79-d632-4d0a-b017-d5b0eb342efc")
+	)
+	(wire
+		(pts
+			(xy 97.79 88.9) (xy 97.79 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5772a15a-ddb6-4707-99bd-20e7b2a9e8a4")
+	)
+	(wire
+		(pts
+			(xy 100.33 77.47) (xy 100.33 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5789cc18-2b26-41db-9d9c-cfa0c9573fa6")
+	)
+	(wire
+		(pts
+			(xy 67.31 133.35) (xy 67.31 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57f8a2b4-13c6-4f4a-91be-1fbc00a852ea")
+	)
+	(bus
+		(pts
+			(xy 236.22 43.18) (xy 245.11 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ee8e60f-48d1-4c00-b5c7-7c16b1366a72")
+	)
+	(bus
+		(pts
+			(xy 102.87 50.8) (xy 93.98 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fcc41d4-6b91-4895-a5b9-ed9a673a26dc")
+	)
+	(wire
+		(pts
+			(xy 82.55 73.66) (xy 97.79 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fe10bb1-c1ec-451a-8b45-590a11b4bf3a")
+	)
+	(bus
+		(pts
+			(xy 180.34 52.07) (xy 196.85 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "690e9590-b883-4b74-b751-dcd7310bc9c2")
+	)
+	(wire
+		(pts
+			(xy 232.41 80.01) (xy 240.03 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b157dc5-055f-47e4-ab5a-96fde2d445b0")
+	)
+	(bus
+		(pts
+			(xy 46.99 57.15) (xy 55.88 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7360d45a-c7b8-48cc-856f-292074e53b54")
+	)
+	(bus
+		(pts
+			(xy 232.41 39.37) (xy 245.11 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75d5d20a-5f9b-4df0-be24-e6137d99885b")
+	)
+	(bus
+		(pts
+			(xy 146.05 41.91) (xy 157.48 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7699e8b4-ac4e-44eb-bffc-5341c97370b0")
+	)
+	(wire
+		(pts
+			(xy 67.31 158.75) (xy 279.4 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f636f21-b67e-4c70-85bf-c1f17ca380d7")
+	)
+	(wire
+		(pts
+			(xy 185.42 69.85) (xy 185.42 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f8893bb-d608-474d-a1a8-b4f313637db1")
+	)
+	(wire
+		(pts
+			(xy 232.41 95.25) (xy 240.03 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fb4a8a7-cad9-43f5-9bdb-659510d0e016")
+	)
+	(bus
+		(pts
+			(xy 193.04 93.98) (xy 196.85 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d36ac14-d787-4b96-a67a-61f96308361f")
+	)
+	(bus
+		(pts
+			(xy 109.22 95.25) (xy 100.33 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d3b9b06-a3bd-4eab-8c90-37a1c3d079ec")
+	)
+	(wire
+		(pts
+			(xy 100.33 92.71) (xy 100.33 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "912641c7-1438-426f-9054-0d7879541060")
+	)
+	(wire
+		(pts
+			(xy 196.85 107.95) (xy 52.07 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "916f69af-69da-4784-a9ca-237167db7512")
+	)
+	(wire
+		(pts
+			(xy 182.88 129.54) (xy 176.53 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9451b462-e209-41b1-8216-317518487ae6")
+	)
+	(bus
+		(pts
+			(xy 146.05 85.09) (xy 157.48 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2ae312c-6d51-484e-a3bc-10ae6d3f9d83")
+	)
+	(wire
+		(pts
+			(xy 97.79 129.54) (xy 116.84 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4cd8220-895a-4103-9f8c-ddae95738555")
+	)
+	(wire
+		(pts
+			(xy 146.05 30.48) (xy 196.85 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4de13f2-e8cb-4047-9138-0bc66641ec4d")
+	)
+	(wire
+		(pts
+			(xy 100.33 58.42) (xy 93.98 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad490725-4198-4a5d-8278-37b7f57f7c45")
+	)
+	(bus
+		(pts
+			(xy 236.22 57.15) (xy 245.11 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3817c4a-db39-4b2c-8efb-3f18cb217bcc")
+	)
+	(wire
+		(pts
+			(xy 52.07 107.95) (xy 52.07 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4b212c7-af8e-4c43-90f6-36abc4cbab04")
+	)
+	(bus
+		(pts
+			(xy 46.99 96.52) (xy 55.88 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf814104-9edd-4eda-b2ba-ead52bb83d84")
+	)
+	(wire
+		(pts
+			(xy 232.41 92.71) (xy 240.03 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c242becb-1b65-4d5d-aa32-714a7e3991f5")
+	)
+	(bus
+		(pts
+			(xy 100.33 100.33) (xy 93.98 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c50ab292-37e4-404a-ae49-83cc18115f05")
+	)
+	(wire
+		(pts
+			(xy 104.14 86.36) (xy 109.22 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c60a3f5a-d9df-461c-b653-3cf953557f4d")
+	)
+	(wire
+		(pts
+			(xy 67.31 133.35) (xy 73.66 133.35)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 255 0 6 1)
+		)
+		(uuid "d307a01e-092a-4d7c-ac47-d4d47c175e5a")
+	)
+	(wire
+		(pts
+			(xy 143.51 129.54) (xy 148.59 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9f63d7e-e629-4189-a768-3ba7ed97b2c8")
+	)
+	(wire
+		(pts
+			(xy 196.85 147.32) (xy 101.6 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db4e28aa-2153-4ac0-baeb-5f1486d15712")
+	)
+	(wire
+		(pts
+			(xy 104.14 104.14) (xy 185.42 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc750ab3-a2aa-45d5-b4c7-1ed52b5bae9c")
+	)
+	(wire
+		(pts
+			(xy 279.4 129.54) (xy 279.4 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e30ab72b-7480-4306-8b98-fa622c86f95a")
+	)
+	(bus
+		(pts
+			(xy 236.22 43.18) (xy 236.22 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e32cb734-394d-4253-b4c1-1d3958d12b21")
+	)
+	(wire
+		(pts
+			(xy 232.41 129.54) (xy 240.03 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e61354f6-d856-4bdd-83b7-1f13faceb1d3")
+	)
+	(wire
+		(pts
+			(xy 148.59 128.27) (xy 148.59 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb65c8b8-b0c9-4d56-b599-90244c82b5be")
+	)
+	(wire
+		(pts
+			(xy 148.59 129.54) (xy 156.21 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edaa530f-f0b0-411f-8f75-a14beea96ae2")
+	)
+	(wire
+		(pts
+			(xy 46.99 123.19) (xy 116.84 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f898b55f-1895-42f5-99f0-912cbf409e4e")
+	)
+	(wire
+		(pts
+			(xy 93.98 88.9) (xy 97.79 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb4c2229-c65a-4e78-bc05-81c981ab273f")
+	)
+	(bus
+		(pts
+			(xy 146.05 58.42) (xy 157.48 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd54173d-8dbf-43f2-9aaf-8acf51608369")
+	)
+	(wire
+		(pts
+			(xy 82.55 77.47) (xy 100.33 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffbfccc9-084a-4071-8a16-8693b531f218")
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 182.88 125.73 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "035317c4-5ab1-45e8-9d5e-c7f535de8e1a")
+		(property "Reference" "#PWR088"
+			(at 182.88 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 182.88 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 182.88 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 182.88 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "80e0dbf5-02f2-4587-bb40-a97d50734488")
+		)
+		(instances
+			(project "OrangePie"
+				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f"
+					(reference "#PWR088")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Graphic:SYM_ESD_Large")
+		(at 35.56 181.61 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4747f813-219c-441d-b6c2-447d41d87f97")
+		(property "Reference" "#SYM1"
+			(at 35.56 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "SYM_ESD_Large"
+			(at 35.56 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Symbol:ESD-Logo_6.6x6mm_SilkScreen"
+			(at 35.433 182.372 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 35.433 182.372 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "ESD warning/\"Do not touch\" symbol, large"
+			(at 35.56 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project ""
+				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f"
+					(reference "#SYM1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 148.59 128.27 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4a546635-6ced-4cfb-b9ff-a5404581115e")
+		(property "Reference" "#PWR058"
+			(at 148.59 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 148.59 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 148.59 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5c1e114c-b936-42cc-80d9-48479cc56f92")
+		)
+		(instances
+			(project "OrangePie"
+				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f"
+					(reference "#PWR058")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 55.88 71.12)
+		(size 26.67 8.89)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "084f5268-da4d-42c1-ab4c-8df67e35e1fc")
+		(property "Sheetname" "CAN pwr sw"
+			(at 55.88 70.4084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CAN pwr sw.kicad_sch"
+			(at 55.88 80.5946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CAN_3V3" output
+			(at 82.55 73.66 0)
+			(uuid "88ca0379-25c5-40c1-8f85-487c04281378")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAN_5V" output
+			(at 82.55 77.47 0)
+			(uuid "136fc60c-acd3-44c9-bc1d-4b7b45999a0a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAN_POWER_ON" input
+			(at 55.88 74.93 180)
+			(uuid "6946c98b-9fab-4752-b98f-bc1c802d48d0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "OrangePie"
+				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f"
+					(page "15")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 116.84 119.38)
+		(size 26.67 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "173701d7-f398-4eb9-8378-88f17944d65b")
+		(property "Sheetname" "Power Oring"
+			(at 116.84 118.6684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power Oring.kicad_sch"
+			(at 116.84 141.5546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "BUCK_IN" input
+			(at 116.84 129.54 180)
+			(uuid "b7d3ee64-9ada-4cac-a294-fb289b15fd3d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "STDBY_IN" input
+			(at 116.84 123.19 180)
+			(uuid "4e809a70-55b6-42d0-b091-1a3c58f16573")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{STDBY EN}" input
+			(at 116.84 137.16 180)
+			(uuid "c4987e54-4794-4145-81a7-52e57b7f712c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "5_VOUT" input
+			(at 143.51 129.54 0)
+			(uuid "3da4a985-a476-456a-9449-48d3e8d7e4e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "OrangePie"
+				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 109.22 54.61)
+		(size 36.83 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "285b75df-88b4-4328-84e3-9524aab48e89")
+		(property "Sheetname" "USB-CAN"
+			(at 109.22 53.8984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "USB-CAN.kicad_sch"
+			(at 109.22 72.9746 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB_CAN{USB}" input
+			(at 146.05 58.42 0)
+			(uuid "6bc11fde-5ef6-4d54-a472-02a4bc125906")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAN_TR{RXD TXD}" input
+			(at 109.22 58.42 180)
+			(uuid "0c2dad42-2462-4578-b91b-6e0c4012d500")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "NRST" input
+			(at 109.22 67.31 180)
+			(uuid "2b91af57-d6e1-431a-8067-21044413733a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "OrangePie"
+				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 156.21 119.38)
+		(size 20.32 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "36130b4e-f3f8-4933-bdbd-696c66fc050c")
+		(property "Sheetname" "LDO"
+			(at 156.21 118.6684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "LDO.kicad_sch"
+			(at 156.21 142.8246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "5_IN" input
+			(at 156.21 129.54 180)
+			(uuid "87aaea60-a219-45be-acf5-2bf986ee464e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "3V3_OUT" input
+			(at 176.53 129.54 0)
+			(uuid "b1739788-ca23-4131-9308-8a33a4a971a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "OrangePie"
+				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f"
+					(page "19")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 240.03 72.39)
+		(size 34.29 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "4d4eff6e-f620-4899-aa56-71482e8e558f")
+		(property "Sheetname" "USER LED AND BUTTON"
+			(at 240.03 71.6784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "USER LED AND BUTTON.kicad_sch"
+			(at 240.03 102.1846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USER LED 1" output
+			(at 240.03 95.25 180)
+			(uuid "b79f3798-5392-473d-91d3-337d88127cb2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USER BUTTON" input
+			(at 240.03 77.47 180)
+			(uuid "ea03d2a3-72b3-4632-b45a-9bf151cc6a42")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ON OFF BTN" input
+			(at 240.03 80.01 180)
+			(uuid "a293b372-8118-4c61-8806-ee44175522a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USER LED 2" output
+			(at 240.03 97.79 180)
+			(uuid "529d7d66-cdae-4ca9-8257-ecb1c0afc82b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "STATUS LED" output
+			(at 240.03 92.71 180)
+			(uuid "d444fdad-bced-4961-ad07-cd6bef0a5094")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "OrangePie"
+				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 55.88 48.26)
+		(size 38.1 16.51)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "4ef8679b-7d0c-4776-8ce3-817c4ec1763f")
+		(property "Sheetname" "Can Transiver"
+			(at 55.88 47.5484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Can Transiver.kicad_sch"
+			(at 55.88 65.3546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CAN_TR{RXD TXD}" input
+			(at 93.98 50.8 0)
+			(uuid "9eba0e41-a8fa-4c4d-a935-7cd7076eb6b5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAN_TR_OUT{CAN}" input
+			(at 55.88 57.15 180)
+			(uuid "e234b2b2-8d2b-4221-a02b-d6506102558d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAN_3V3" input
+			(at 93.98 62.23 0)
+			(uuid "992c7aa3-cd15-4bd2-a86f-3a780679b8a2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAN_5V" input
+			(at 93.98 58.42 0)
+			(uuid "573847d5-f38e-4c0e-b840-45670a571848")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "OrangePie"
+				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 22.86 24.13)
+		(size 24.13 134.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "50dedcd5-65c1-4d6e-8d03-473117f8d376")
+		(property "Sheetname" "DIN41612 connector"
+			(at 22.86 23.4184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "DIN41612 connector.kicad_sch"
+			(at 22.86 159.3346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "12V out" input
+			(at 46.99 133.35 0)
+			(uuid "4651c799-15d2-485c-bf1b-1ea730d48de3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GPIOC[0..15]" input
+			(at 46.99 45.72 0)
+			(uuid "83ceafa4-5906-4d95-9218-469cfbd3ac50")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GPIOL[0..15]" input
+			(at 46.99 41.91 0)
+			(uuid "47fe6d4d-be0d-41cf-b354-427a272aec6c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAN2_TR_OUT{CAN}" input
+			(at 46.99 57.15 0)
+			(uuid "da3ce72a-7c9f-4f51-b6e1-eaf69e4f90a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAN1_TR_OUT{CAN}" input
+			(at 46.99 96.52 0)
+			(uuid "2c351b30-0272-4568-82d8-69a57fb082b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_DEBUG{USB}" input
+			(at 46.99 114.3 0)
+			(uuid "8e113129-0e65-409a-aac7-0feead7733ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5v_STDBY" input
+			(at 46.99 123.19 0)
+			(uuid "4f91f499-8720-478c-a342-52ec8a32f753")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GPIOR[0..13]" input
+			(at 46.99 49.53 0)
+			(uuid "8cb517fd-f4c8-454d-b95b-0301c4abec5e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "OrangePie"
+				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 109.22 24.13)
+		(size 36.83 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "5c90feeb-24b4-4351-a3fd-4dbcb45d386c")
+		(property "Sheetname" "Audio Codec"
+			(at 109.22 23.4184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Audio Codec.kicad_sch"
+			(at 109.22 46.3046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB_AUDIO{USB}" input
+			(at 146.05 41.91 0)
+			(uuid "0a559832-9132-40c9-b3fa-afe4dde9a3f2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DAC reset" input
+			(at 146.05 30.48 0)
+			(uuid "7f26a71b-433f-44f3-ba2f-2614d1821500")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Audio_out" output
+			(at 109.22 27.94 180)
+			(uuid "20a4dc15-647c-49e4-9568-aa4c82f5a9d2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MIC_IN" input
+			(at 109.22 38.1 180)
+			(uuid "abedf77d-4893-454f-a2fe-2f460f677fe2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "OrangePie"
+				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 109.22 81.28)
+		(size 36.83 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "661cefeb-0067-4098-9659-2f5f60e5a8f3")
+		(property "Sheetname" "USB-CAN1"
+			(at 109.22 80.5684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "USB-CAN.kicad_sch"
+			(at 109.22 99.6446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB_CAN{USB}" input
+			(at 146.05 85.09 0)
+			(uuid "979559eb-5a33-4214-adaa-b34843f100a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAN_TR{RXD TXD}" input
+			(at 109.22 95.25 180)
+			(uuid "577c9143-074b-4474-bf1d-23f861472ffa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "NRST" input
+			(at 109.22 86.36 180)
+			(uuid "1ee6c741-42af-45ba-9b50-ca309918dc43")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "OrangePie"
+				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 245.11 36.83)
+		(size 29.21 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "6795f84c-4c2f-4fb2-bd1b-dc83d61d75c6")
+		(property "Sheetname" "CH340_DEBUG"
+			(at 245.11 36.1184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CH340_DEBUG.kicad_sch"
+			(at 245.11 47.5746 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "FRONT_PANEL{USB}" output
+			(at 245.11 43.18 180)
+			(uuid "8ea6f722-305f-41e2-a42b-15092364f37d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "UART_DEBUG{UART}" input
+			(at 245.11 39.37 180)
+			(uuid "8d686e7a-b0f8-49a2-a592-8b70553258bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "OrangePie"
+				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 55.88 24.13)
+		(size 38.1 6.35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "6c9e1246-7a51-4576-9d1b-0ddaad503291")
+		(property "Sheetname" "Speaker+AMP"
+			(at 55.88 23.4184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Speaker+AMP.kicad_sch"
+			(at 55.88 31.0646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "OrangePie"
+				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f"
+					(page "17")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 245.11 53.34)
+		(size 29.21 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "86d81324-cbad-4692-8b67-2c038a3e8215")
+		(property "Sheetname" "Panel USB"
+			(at 245.11 52.6284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Panel USB.kicad_sch"
+			(at 245.11 61.5446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "FRONT_PANEL{USB}" output
+			(at 245.11 57.15 180)
+			(uuid "ae4d579b-1a47-46f6-b916-6c25d1a95a07")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "OrangePie"
+				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f"
+					(page "14")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 55.88 86.36)
+		(size 38.1 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "90c85cbd-0f83-4bab-9a58-f576d03aa82a")
+		(property "Sheetname" "Can Transiver1"
+			(at 55.88 85.6484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Can Transiver.kicad_sch"
+			(at 55.88 104.7246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CAN_TR{RXD TXD}" input
+			(at 93.98 100.33 0)
+			(uuid "8d4611af-c0e5-4ebd-bebd-1ce8b7b3e41f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAN_TR_OUT{CAN}" input
+			(at 55.88 96.52 180)
+			(uuid "a985a48b-0b28-4f11-9da3-c9ac65e26e9f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAN_3V3" input
+			(at 93.98 88.9 0)
+			(uuid "80a06b44-bcfc-422b-bd18-0557827aec22")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAN_5V" input
+			(at 93.98 92.71 0)
+			(uuid "57337d84-43ce-429f-be50-2b6a539edc54")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "OrangePie"
+				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 55.88 35.56)
+		(size 38.1 6.35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "bc37e08b-dfdd-4678-84b6-e2333d139184")
+		(property "Sheetname" "MIC"
+			(at 55.88 34.8484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MIC.kicad_sch"
+			(at 55.88 42.4946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "OrangePie"
+				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f"
+					(page "19")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 196.85 24.13)
+		(size 35.56 128.27)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "d2960c43-83cc-4db9-89f3-db63fa692eb6")
+		(property "Sheetname" "OrangePi 5 pro Header"
+			(at 196.85 23.4184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "OrangePi 5 pro Header.kicad_sch"
+			(at 196.85 152.9846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CAN_TR{RXD TXD}" input
+			(at 196.85 93.98 180)
+			(uuid "88e08367-c4f8-46b9-bf74-320bede9bab5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_SBC{USB}" input
+			(at 196.85 114.3 180)
+			(uuid "661e109e-e418-40bb-8abd-1f6bad1a350e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAN_PWM" output
+			(at 232.41 129.54 0)
+			(uuid "bd8da445-323a-4936-9add-d282f7671c0e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USER BUTTON" input
+			(at 232.41 77.47 0)
+			(uuid "153eaf2c-00f4-4788-84c8-f810b8f1ce51")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ON OFF BTN" input
+			(at 232.41 80.01 0)
+			(uuid "1fe33b74-faa3-4b51-bbed-0208a71fcf6e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "STATUS LED" output
+			(at 232.41 92.71 0)
+			(uuid "1705f22b-b27b-432b-9476-8cbcdf57d84b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART_DEBUG{UART}" input
+			(at 232.41 39.37 0)
+			(uuid "16050b0d-c210-4cde-be48-4dab6b739fa8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_OUT{USB}" input
+			(at 196.85 52.07 180)
+			(uuid "f0a8e889-d30d-4624-99a3-1393e630f3c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USER LED 1" output
+			(at 232.41 95.25 0)
+			(uuid "34e5d24b-d538-4dd2-b476-11397bbd105c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USER LED 2" output
+			(at 232.41 97.79 0)
+			(uuid "45174e0e-8b5e-42ff-b53f-3706f37eabbd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BUCK_EN" input
+			(at 196.85 147.32 180)
+			(uuid "ad906d94-5582-4f5b-a200-7d12c6282fd1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAN RST" input
+			(at 196.85 69.85 180)
+			(uuid "753c9473-b5f2-4a56-96e6-b2859eadae41")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DAC RST" input
+			(at 196.85 30.48 180)
+			(uuid "423c764f-298b-494b-9371-881b40dce14b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAN_3V3_ON" output
+			(at 196.85 107.95 180)
+			(uuid "87ab0a61-7454-450d-b273-ae1356176799")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "OrangePie"
+				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 157.48 36.83)
+		(size 22.86 62.23)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "d3741ba6-986f-4446-bdcd-c781f28afbee")
+		(property "Sheetname" "USB HUB"
+			(at 157.48 36.1184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "USB HUB.kicad_sch"
+			(at 157.48 99.6446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB3{USB}" input
+			(at 157.48 58.42 180)
+			(uuid "5970dab1-25ba-4764-9e03-3c885db4ddf4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB4{USB}" input
+			(at 157.48 95.25 180)
+			(uuid "c3eed846-b3e2-44b6-9925-15dcf71f83b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_SBC{USB}" input
+			(at 180.34 52.07 0)
+			(uuid "31b4ff8a-1307-4e46-8103-fd159ff39932")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_AUDIO{USB}" input
+			(at 157.48 41.91 180)
+			(uuid "02f184c8-4bf1-47d1-9c10-a7c146c15143")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_CAN{USB}" input
+			(at 157.48 85.09 180)
+			(uuid "6922329f-bfb3-44c2-80d1-b42bdf9996ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "OrangePie"
+				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 240.03 116.84)
+		(size 34.29 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "ddd125ab-d3f0-4627-8bf0-c5c0a9168cb7")
+		(property "Sheetname" "FAN controller"
+			(at 240.03 116.1284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "FAN controller.kicad_sch"
+			(at 240.03 142.8246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "FAN_PWM" input
+			(at 240.03 129.54 180)
+			(uuid "8726bfff-079b-4601-b24c-076dc4b03b4e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "12V_IN" input
+			(at 274.32 129.54 0)
+			(uuid "b746b12e-b6dd-4f71-b7ed-91c4b3206d4c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "OrangePie"
+				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 73.66 127)
+		(size 24.13 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "fa68c879-ed97-450e-814c-4bbcc113b22b")
+		(property "Sheetname" "5v buck"
+			(at 73.66 126.2884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "5v buck.kicad_sch"
+			(at 73.66 140.2846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "V_{IN}" input
+			(at 73.66 133.35 180)
+			(uuid "b8abae16-d4d4-40cf-b51f-9308c2498cc3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Pgood" input
+			(at 97.79 137.16 0)
+			(uuid "15c3c415-0138-48fd-94ef-b8e9313a5f52")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BUCK_OUT" input
+			(at 97.79 129.54 0)
+			(uuid "57b3b577-2af0-4705-b61a-6d22da70c262")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "OrangePie"
+				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

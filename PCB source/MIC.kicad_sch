@@ -1,0 +1,11 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "e196c643-f0cc-435d-9c20-4ac58a1bf9f0")
+	(paper "A4")
+	(title_block
+		(title "SBCwich")
+	)
+	(lib_symbols)
+)

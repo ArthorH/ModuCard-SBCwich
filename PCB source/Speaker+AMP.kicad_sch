@@ -1,0 +1,22 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "667df3d4-bd54-4410-8a8b-d277a359bc27")
+	(paper "A4")
+	(title_block
+		(title "SBCwich")
+	)
+	(lib_symbols)
+	(hierarchical_label "Audio_IN"
+		(shape input)
+		(at 201.93 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f350109f-3571-4c99-adde-e956f4f8610f")
+	)
+)
