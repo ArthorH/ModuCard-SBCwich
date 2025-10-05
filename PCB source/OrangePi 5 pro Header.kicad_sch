@@ -2393,6 +2393,10 @@
 		(at 95.25 46.99)
 		(uuid "d864c949-c1a6-4aca-a485-c59332456323")
 	)
+	(no_connect
+		(at 95.25 85.09)
+		(uuid "eefcc647-879e-4a20-93fc-a3fd892e8ece")
+	)
 	(bus_entry
 		(at 209.55 129.54)
 		(size -2.54 -2.54)
@@ -2547,7 +2551,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 156.21) (xy 118.11 156.21)
+			(xy 83.82 156.21) (xy 100.33 156.21)
 		)
 		(stroke
 			(width 0)
@@ -2787,7 +2791,17 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 152.4) (xy 114.3 152.4)
+			(xy 107.95 156.21) (xy 118.11 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62adaa67-1203-498e-b89b-89525c66a598")
+	)
+	(wire
+		(pts
+			(xy 83.82 152.4) (xy 100.33 152.4)
 		)
 		(stroke
 			(width 0)
@@ -2937,6 +2951,16 @@
 	)
 	(wire
 		(pts
+			(xy 107.95 152.4) (xy 114.3 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9188df08-5a33-44a3-894f-b845014dd546")
+	)
+	(wire
+		(pts
 			(xy 175.26 116.84) (xy 175.26 113.03)
 		)
 		(stroke
@@ -2954,16 +2978,6 @@
 			(type default)
 		)
 		(uuid "9b145ff1-6665-465e-985f-a4ca3dd65ce4")
-	)
-	(wire
-		(pts
-			(xy 83.82 85.09) (xy 95.25 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad92b9d9-976c-45b7-8bd7-bf940d427e55")
 	)
 	(bus
 		(pts
@@ -3236,7 +3250,7 @@
 		(uuid "2af1a66c-2b9a-414f-9325-a68ed8208a30")
 	)
 	(label "USB_OUT.D+"
-		(at 93.98 156.21 0)
+		(at 83.82 156.21 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3276,7 +3290,7 @@
 		(uuid "74092998-b905-4ff8-a199-c5b6a4393f8c")
 	)
 	(label "USB_OUT.D-"
-		(at 93.98 152.4 0)
+		(at 83.82 152.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3411,17 +3425,6 @@
 		)
 		(uuid "5323ebae-e491-4466-84be-a01fbe00c792")
 	)
-	(hierarchical_label "CAN RST 2"
-		(shape input)
-		(at 83.82 85.09 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5886710a-1374-406b-97c4-e1598d955213")
-	)
 	(hierarchical_label "DAC RST"
 		(shape input)
 		(at 175.26 87.63 0)
@@ -3477,7 +3480,7 @@
 		)
 		(uuid "b987bcc7-ec6c-47a1-b64f-e8d68768686d")
 	)
-	(hierarchical_label "CAN RST 1"
+	(hierarchical_label "CAN RST"
 		(shape input)
 		(at 83.82 88.9 180)
 		(effects
@@ -3511,6 +3514,227 @@
 		(uuid "cee292a9-76b5-4979-8a83-0cb0e79fd32b")
 	)
 	(symbol
+		(lib_id "PCM_JLCPCB-Resistors:0402,22Ω")
+		(at 104.14 156.21 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1130d453-1c9c-454f-aec7-b6efe410d7c2")
+		(property "Reference" "R4"
+			(at 108.966 154.686 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22Ω"
+			(at 104.14 156.21 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:R_0402"
+			(at 104.14 157.988 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF220JTCE_C25092.pdf"
+			(at 104.14 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±100ppm/°C 22Ω 0402 Chip Resistor - Surface Mount ROHS"
+			(at 104.14 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25092"
+			(at 104.14 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Stock" "2158519"
+			(at 104.14 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Price" "0.004USD"
+			(at 104.14 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Process" "SMT"
+			(at 104.14 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Minimum Qty" "20"
+			(at 104.14 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Attrition Qty" "10"
+			(at 104.14 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 104.14 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Category" "Resistors,Chip Resistor - Surface Mount"
+			(at 104.14 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 104.14 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part" "0402WGF220JTCE"
+			(at 104.14 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Resistance" "22Ω"
+			(at 104.14 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Power(Watts)" "62.5mW"
+			(at 104.14 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Type" "Thick Film Resistors"
+			(at 104.14 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Overload Voltage (Max)" "50V"
+			(at 104.14 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Operating Temperature Range" "-55°C~+155°C"
+			(at 104.14 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Tolerance" "±1%"
+			(at 104.14 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 104.14 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "59248d63-8911-476c-b54a-24373dc15202")
+		)
+		(pin "1"
+			(uuid "cd78ebbf-3969-4dc3-bd2a-bbc2435051b0")
+		)
+		(instances
+			(project "OrangePie"
+				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/d2960c43-83cc-4db9-89f3-db63fa692eb6"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 147.32 139.7 0)
 		(unit 1)
@@ -3520,7 +3744,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "142ee62c-7777-46d5-a979-341b50ecaf36")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR032"
 			(at 147.32 146.05 0)
 			(effects
 				(font
@@ -3570,7 +3794,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/d2960c43-83cc-4db9-89f3-db63fa692eb6"
-					(reference "#PWR031")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -3585,7 +3809,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "18eee708-4eb2-4fd8-bc1d-994497f7b417")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR035"
 			(at 256.54 81.28 0)
 			(effects
 				(font
@@ -3635,7 +3859,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/d2960c43-83cc-4db9-89f3-db63fa692eb6"
-					(reference "#PWR027")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -3651,7 +3875,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2018628f-5bce-45c1-95dc-f340363732d9")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR031"
 			(at 121.92 144.78 0)
 			(effects
 				(font
@@ -3701,7 +3925,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/d2960c43-83cc-4db9-89f3-db63fa692eb6"
-					(reference "#PWR030")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -3716,7 +3940,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3d23b857-916f-4b20-9475-6005272197bb")
-		(property "Reference" "R44"
+		(property "Reference" "R5"
 			(at 163.576 152.146 90)
 			(effects
 				(font
@@ -3922,7 +4146,7 @@
 		(instances
 			(project ""
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/d2960c43-83cc-4db9-89f3-db63fa692eb6"
-					(reference "R44")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -3938,7 +4162,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "45b790e7-0433-4904-9388-845addcebfe1")
-		(property "Reference" "R40"
+		(property "Reference" "R1"
 			(at 62.23 102.87 0)
 			(effects
 				(font
@@ -4145,7 +4369,7 @@
 		(instances
 			(project ""
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/d2960c43-83cc-4db9-89f3-db63fa692eb6"
-					(reference "R40")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -4161,7 +4385,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "62996c44-656b-4f17-8f5a-2e078a6aface")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR033"
 			(at 175.26 46.99 0)
 			(effects
 				(font
@@ -4211,7 +4435,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/d2960c43-83cc-4db9-89f3-db63fa692eb6"
-					(reference "#PWR026")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -4227,7 +4451,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "67a399c8-64ad-4cf3-ae51-bca8f90f94d8")
-		(property "Reference" "R41"
+		(property "Reference" "R2"
 			(at 62.23 113.03 0)
 			(effects
 				(font
@@ -4434,7 +4658,7 @@
 		(instances
 			(project ""
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/d2960c43-83cc-4db9-89f3-db63fa692eb6"
-					(reference "R41")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -4450,7 +4674,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6e54a378-b3f3-4a82-9d84-690a5a69acb0")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR030"
 			(at 91.44 139.7 0)
 			(effects
 				(font
@@ -4500,7 +4724,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/d2960c43-83cc-4db9-89f3-db63fa692eb6"
-					(reference "#PWR029")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -4516,7 +4740,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6fb27cdd-43cc-46f0-8179-ae4dcdbbb995")
-		(property "Reference" "C6"
+		(property "Reference" "C1"
 			(at 259.08 54.61 0)
 			(effects
 				(font
@@ -4696,7 +4920,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/d2960c43-83cc-4db9-89f3-db63fa692eb6"
-					(reference "C6")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -4712,7 +4936,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "78f843dc-79f9-420b-b984-24b6bb6b2077")
-		(property "Reference" "#PWR0127"
+		(property "Reference" "#PWR029"
 			(at 59.69 124.46 0)
 			(effects
 				(font
@@ -4762,7 +4986,228 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/d2960c43-83cc-4db9-89f3-db63fa692eb6"
-					(reference "#PWR0127")
+					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Resistors:0402,22Ω")
+		(at 104.14 152.4 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7a35a8f1-aa55-4627-9e4f-c8b85693e8a9")
+		(property "Reference" "R3"
+			(at 108.966 150.876 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22Ω"
+			(at 104.14 152.4 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:R_0402"
+			(at 104.14 154.178 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF220JTCE_C25092.pdf"
+			(at 104.14 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "62.5mW Thick Film Resistors 50V ±1% ±100ppm/°C 22Ω 0402 Chip Resistor - Surface Mount ROHS"
+			(at 104.14 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25092"
+			(at 104.14 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Stock" "2158519"
+			(at 104.14 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Price" "0.004USD"
+			(at 104.14 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Process" "SMT"
+			(at 104.14 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Minimum Qty" "20"
+			(at 104.14 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Attrition Qty" "10"
+			(at 104.14 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 104.14 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Category" "Resistors,Chip Resistor - Surface Mount"
+			(at 104.14 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 104.14 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part" "0402WGF220JTCE"
+			(at 104.14 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Resistance" "22Ω"
+			(at 104.14 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Power(Watts)" "62.5mW"
+			(at 104.14 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Type" "Thick Film Resistors"
+			(at 104.14 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Overload Voltage (Max)" "50V"
+			(at 104.14 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Operating Temperature Range" "-55°C~+155°C"
+			(at 104.14 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Tolerance" "±1%"
+			(at 104.14 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 104.14 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3f52543a-b6ca-4211-9e40-fb08c7b14326")
+		)
+		(pin "1"
+			(uuid "5f1305df-4365-4517-ad29-61c1d43ec685")
+		)
+		(instances
+			(project "OrangePie"
+				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/d2960c43-83cc-4db9-89f3-db63fa692eb6"
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -4777,7 +5222,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "89f890a9-0076-4937-bc6c-8b466cd30834")
-		(property "Reference" "R45"
+		(property "Reference" "R6"
 			(at 163.576 155.956 90)
 			(effects
 				(font
@@ -4983,7 +5428,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/d2960c43-83cc-4db9-89f3-db63fa692eb6"
-					(reference "R45")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -5208,7 +5653,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bdfa1357-300d-4bff-9310-671c315d6d9c")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR034"
 			(at 175.26 137.16 0)
 			(effects
 				(font
@@ -5258,7 +5703,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/d2960c43-83cc-4db9-89f3-db63fa692eb6"
-					(reference "#PWR028")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)

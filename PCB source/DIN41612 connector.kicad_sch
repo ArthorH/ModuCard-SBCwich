@@ -2532,6 +2532,12 @@
 		)
 	)
 	(junction
+		(at 82.55 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "44e40607-1208-4ae2-b988-040d0696af21")
+	)
+	(junction
 		(at 154.94 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4167,7 +4173,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 21.59) (xy 88.9 21.59)
+			(xy 76.2 21.59) (xy 82.55 21.59)
 		)
 		(stroke
 			(width 0)
@@ -4524,6 +4530,16 @@
 			(type default)
 		)
 		(uuid "e3686c92-aaba-492f-afe5-8d45a18878b1")
+	)
+	(wire
+		(pts
+			(xy 82.55 21.59) (xy 88.9 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4ca7acb-13e7-4013-8918-69c82d3392a7")
 	)
 	(bus
 		(pts
@@ -5584,7 +5600,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "1721cd64-2dbb-41df-ac99-15e1a0041d5d")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR014"
 			(at 71.12 107.95 0)
 			(effects
 				(font
@@ -5634,7 +5650,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/50dedcd5-65c1-4d6e-8d03-473117f8d376"
-					(reference "#PWR016")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -5649,7 +5665,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "25d1a744-5ba9-48e6-9818-f075a0c8eec6")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR019"
 			(at 71.12 140.97 0)
 			(effects
 				(font
@@ -5699,7 +5715,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/50dedcd5-65c1-4d6e-8d03-473117f8d376"
-					(reference "#PWR022")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -5715,7 +5731,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "260971ec-d9ef-4c19-bb87-4a3d8cee2233")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR07"
 			(at 69.85 29.21 0)
 			(effects
 				(font
@@ -5765,7 +5781,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/50dedcd5-65c1-4d6e-8d03-473117f8d376"
-					(reference "#PWR03")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -5781,7 +5797,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2d778ec0-b474-45e7-ac64-6e742310e9b8")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR09"
 			(at 69.85 44.45 0)
 			(effects
 				(font
@@ -5831,7 +5847,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/50dedcd5-65c1-4d6e-8d03-473117f8d376"
-					(reference "#PWR07")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -5847,7 +5863,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "319ef06f-9fd0-4ec9-b68a-838b659e558a")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR026"
 			(at 138.43 52.07 0)
 			(effects
 				(font
@@ -5897,7 +5913,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/50dedcd5-65c1-4d6e-8d03-473117f8d376"
-					(reference "#PWR010")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -5913,7 +5929,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "330b0cf4-aa55-4212-974f-541f1b5e05e6")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR025"
 			(at 138.43 44.45 0)
 			(effects
 				(font
@@ -5963,7 +5979,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/50dedcd5-65c1-4d6e-8d03-473117f8d376"
-					(reference "#PWR08")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -6449,7 +6465,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "56b0cd50-d709-40ff-ac86-f7db180a39ff")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR027"
 			(at 138.43 57.15 0)
 			(effects
 				(font
@@ -6499,7 +6515,73 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/50dedcd5-65c1-4d6e-8d03-473117f8d376"
-					(reference "#PWR012")
+					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 82.55 21.59 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "58458fc8-279c-4ee6-83d7-fb28f687d1d7")
+		(property "Reference" "#FLG08"
+			(at 82.55 19.685 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 82.55 16.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 82.55 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 82.55 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 82.55 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a2f92159-fcd2-4b06-bae8-dc6d3e77d257")
+		)
+		(instances
+			(project "OrangePie"
+				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/50dedcd5-65c1-4d6e-8d03-473117f8d376"
+					(reference "#FLG08")
 					(unit 1)
 				)
 			)
@@ -6514,7 +6596,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5e088623-5134-4c7e-8d2f-55c0899f8a53")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR028"
 			(at 185.42 156.21 0)
 			(effects
 				(font
@@ -6564,7 +6646,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/50dedcd5-65c1-4d6e-8d03-473117f8d376"
-					(reference "#PWR048")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -6580,7 +6662,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "65a4678c-cd58-41d9-925a-9aa54ea74a3f")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR022"
 			(at 138.43 21.59 0)
 			(effects
 				(font
@@ -6630,7 +6712,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/50dedcd5-65c1-4d6e-8d03-473117f8d376"
-					(reference "#PWR02")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -6646,7 +6728,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7033742f-a6b5-4632-ab9e-69b521d6a3cd")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR015"
 			(at 71.12 113.03 0)
 			(effects
 				(font
@@ -6696,7 +6778,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/50dedcd5-65c1-4d6e-8d03-473117f8d376"
-					(reference "#PWR017")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -6712,7 +6794,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7fcd2615-aa48-47d2-a2b6-478d177642a8")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR024"
 			(at 138.43 36.83 0)
 			(effects
 				(font
@@ -6762,7 +6844,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/50dedcd5-65c1-4d6e-8d03-473117f8d376"
-					(reference "#PWR06")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -6777,7 +6859,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "873531e9-ba85-4eec-bf59-ff683b9fcb60")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR018"
 			(at 71.12 135.89 0)
 			(effects
 				(font
@@ -6827,7 +6909,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/50dedcd5-65c1-4d6e-8d03-473117f8d376"
-					(reference "#PWR021")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -6843,7 +6925,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8b40765e-f84b-4c8d-9a3e-b3a9dfbcf42a")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR010"
 			(at 69.85 52.07 0)
 			(effects
 				(font
@@ -6893,7 +6975,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/50dedcd5-65c1-4d6e-8d03-473117f8d376"
-					(reference "#PWR09")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -6908,7 +6990,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "96490553-85ef-4a0e-bcf0-b0993c064374")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR020"
 			(at 82.55 191.77 0)
 			(effects
 				(font
@@ -6958,7 +7040,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/50dedcd5-65c1-4d6e-8d03-473117f8d376"
-					(reference "#PWR024")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -6974,7 +7056,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9b8c2972-5038-4812-b8e1-1b7f02cb5838")
-		(property "Reference" "#FLG06"
+		(property "Reference" "#FLG01"
 			(at 149.86 24.765 0)
 			(effects
 				(font
@@ -7024,7 +7106,7 @@
 		(instances
 			(project ""
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/50dedcd5-65c1-4d6e-8d03-473117f8d376"
-					(reference "#FLG06")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -7039,7 +7121,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ac3ace67-d3ef-4ae7-8a06-fcb3da3bd821")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR017"
 			(at 71.12 128.27 0)
 			(effects
 				(font
@@ -7089,7 +7171,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/50dedcd5-65c1-4d6e-8d03-473117f8d376"
-					(reference "#PWR020")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -7105,7 +7187,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b29dfbde-81b1-4d78-ba7b-6515f3eecc2b")
-		(property "Reference" "U403"
+		(property "Reference" "U1"
 			(at 189.23 138.4299 0)
 			(effects
 				(font
@@ -7162,7 +7244,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/50dedcd5-65c1-4d6e-8d03-473117f8d376"
-					(reference "U403")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -7178,7 +7260,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b6d6bae3-e90a-4634-bbad-2d23bb0a8a72")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR021"
 			(at 134.62 100.33 0)
 			(effects
 				(font
@@ -7228,7 +7310,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/50dedcd5-65c1-4d6e-8d03-473117f8d376"
-					(reference "#PWR014")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -7244,7 +7326,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c053ee78-a499-469a-94f8-4cde8a5364da")
-		(property "Reference" "#FLG08"
+		(property "Reference" "#FLG02"
 			(at 154.94 48.895 0)
 			(effects
 				(font
@@ -7294,7 +7376,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/50dedcd5-65c1-4d6e-8d03-473117f8d376"
-					(reference "#FLG08")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -7376,7 +7458,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c38f2d94-d79a-4f30-8a7b-b9e68c051622")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR013"
 			(at 71.12 105.41 0)
 			(effects
 				(font
@@ -7426,7 +7508,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/50dedcd5-65c1-4d6e-8d03-473117f8d376"
-					(reference "#PWR015")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -7442,7 +7524,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "de90da9e-d430-4909-b414-3c4462d86c08")
-		(property "Reference" "#PWR0136"
+		(property "Reference" "#PWR06"
 			(at 69.85 21.59 0)
 			(effects
 				(font
@@ -7492,7 +7574,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/50dedcd5-65c1-4d6e-8d03-473117f8d376"
-					(reference "#PWR0136")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -7507,7 +7589,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f0a4624c-3b70-415a-9a51-3d9ab26f60d0")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR016"
 			(at 71.12 120.65 0)
 			(effects
 				(font
@@ -7557,7 +7639,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/50dedcd5-65c1-4d6e-8d03-473117f8d376"
-					(reference "#PWR018")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -7573,7 +7655,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f1bf3b57-acde-4504-894f-4a4ee0c9260a")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR023"
 			(at 138.43 29.21 0)
 			(effects
 				(font
@@ -7623,7 +7705,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/50dedcd5-65c1-4d6e-8d03-473117f8d376"
-					(reference "#PWR04")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -7638,7 +7720,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f528957f-a244-40c7-bbac-aed958561e11")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR012"
 			(at 71.12 100.33 0)
 			(effects
 				(font
@@ -7688,7 +7770,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/50dedcd5-65c1-4d6e-8d03-473117f8d376"
-					(reference "#PWR013")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -7704,7 +7786,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "fd7aaa4f-b94c-42d7-9d26-e3444024c024")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR08"
 			(at 69.85 36.83 0)
 			(effects
 				(font
@@ -7754,7 +7836,7 @@
 		(instances
 			(project "OrangePie"
 				(path "/3103c9de-f1ba-4d51-8bfc-798df1c75e2f/50dedcd5-65c1-4d6e-8d03-473117f8d376"
-					(reference "#PWR05")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)

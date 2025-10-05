@@ -7,4 +7,6 @@
   (lib (name "PCM2704")(type "KiCad")(uri "${KIPRJMOD}/lib/PCM2704/PCM2704.pretty")(options "")(descr ""))
   (lib (name "SIC471")(type "KiCad")(uri "${KIPRJMOD}/lib/SIC471.pretty")(options "")(descr ""))
   (lib (name "CmediaHS100b")(type "KiCad")(uri "${KIPRJMOD}/lib/CmediaHS100b.pretty")(options "")(descr ""))
+  (lib (name "PAM8304")(type "KiCad")(uri "${KIPRJMOD}/lib/PAM8304/PAM8304.pretty")(options "")(descr ""))
+  (lib (name "20x25can")(type "KiCad")(uri "${KIPRJMOD}/lib/Shield/20x25can.pretty")(options "")(descr ""))
 )

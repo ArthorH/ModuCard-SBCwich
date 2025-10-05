@@ -5,4 +5,5 @@
   (lib (name "PCM2704CDBR")(type "KiCad")(uri "${KIPRJMOD}/lib/PCM2704/PCM2704CDBR.kicad_sym")(options "")(descr ""))
   (lib (name "TL2243")(type "KiCad")(uri "${KIPRJMOD}/lib/TL2243/TL2243.kicad_sym")(options "")(descr ""))
   (lib (name "2169890001")(type "KiCad")(uri "${KIPRJMOD}/lib/USB_C_Upright16pin/2169890001.kicad_sym")(options "")(descr ""))
+  (lib (name "PAM8304")(type "KiCad")(uri "${KIPRJMOD}/lib/PAM8304/PAM8304.kicad_sym")(options "")(descr ""))
 )

@@ -58,100 +58,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "silk_over_copper|99745755|108750513|0df977d3-a01c-4623-b410-60f13e28c9be|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "silk_overlap|100025000|108894800|0df977d3-a01c-4623-b410-60f13e28c9be|3fa6b7f1-c2c0-4037-bc5c-ade499cde20b",
-          ""
-        ],
-        [
-          "silk_overlap|100025000|109494800|0df977d3-a01c-4623-b410-60f13e28c9be|6d175c9e-72ff-4da2-a216-fa086a0571d3",
-          ""
-        ],
-        [
-          "silk_overlap|97225000|108894800|0df977d3-a01c-4623-b410-60f13e28c9be|a3f69953-2452-42fb-a61f-26b80662a822",
-          ""
-        ],
-        [
-          "silk_overlap|97225000|109494800|0df977d3-a01c-4623-b410-60f13e28c9be|e0b86498-701b-4f65-b96b-86cd06d2b6a7",
-          ""
-        ],
-        [
-          "silk_overlap|97925000|108194800|0df977d3-a01c-4623-b410-60f13e28c9be|c2ae6496-7ea6-488f-992f-25033cb6811c",
-          ""
-        ],
-        [
-          "silk_overlap|97925000|110194800|0df977d3-a01c-4623-b410-60f13e28c9be|76a75783-2671-440d-a4df-deeaae4e3b41",
-          ""
-        ],
-        [
-          "silk_overlap|99325000|108194800|0df977d3-a01c-4623-b410-60f13e28c9be|1a19577e-a763-4d17-b809-00a2ca134717",
-          ""
-        ],
-        [
-          "silk_overlap|99325000|110194800|0df977d3-a01c-4623-b410-60f13e28c9be|9bdf6cd2-6e4d-45c9-980f-daea915268c7",
-          ""
-        ],
-        [
-          "solder_mask_bridge|107275000|106650000|a0d0be18-65c6-4929-a398-37a11cd8ea7b|f1b72ac5-ce46-4aae-beb2-4e2d2d0749de",
-          ""
-        ],
-        [
-          "solder_mask_bridge|107725000|106650000|b8981ba8-1836-4904-82d1-7c321abf48de|a0d0be18-65c6-4929-a398-37a11cd8ea7b",
-          ""
-        ],
-        [
-          "solder_mask_bridge|108875000|106650000|f1f0fde8-2799-4888-96ec-02b8df55b058|94dabca9-c87a-49c1-acdb-9c40a16256d1",
-          ""
-        ],
-        [
-          "solder_mask_bridge|109175000|110075000|3f68e71a-cc09-4b60-9ac2-559427c08156|35f8fb28-04f6-468f-bae5-678ee2afc2e8",
-          ""
-        ],
-        [
-          "solder_mask_bridge|109175000|110525000|dabf228c-ed75-432d-8c98-cd0d88d2d234|35f8fb28-04f6-468f-bae5-678ee2afc2e8",
-          ""
-        ],
-        [
-          "solder_mask_bridge|109325000|106650000|ca33275c-eef7-4597-9c28-c5233bd05418|f1f0fde8-2799-4888-96ec-02b8df55b058",
-          ""
-        ],
-        [
-          "solder_mask_bridge|109775000|106650000|2d47f35e-60d2-4798-82b8-83566bac7a37|ca33275c-eef7-4597-9c28-c5233bd05418",
-          ""
-        ],
-        [
-          "solder_mask_bridge|110025000|106800000|9282213d-979f-461c-a908-ccc7ceaaf554|2d47f35e-60d2-4798-82b8-83566bac7a37",
-          ""
-        ],
-        [
-          "solder_mask_bridge|110025000|107250000|62a00bf7-22b5-426c-8df0-07c34bb59de1|9282213d-979f-461c-a908-ccc7ceaaf554",
-          ""
-        ],
-        [
-          "solder_mask_bridge|110025000|107700000|1d3902a9-5bc2-4146-8b5a-dba9d992dec4|62a00bf7-22b5-426c-8df0-07c34bb59de1",
-          ""
-        ],
-        [
-          "solder_mask_bridge|110025000|108150000|0469b492-40c0-4361-a5fd-d3e95c8f46c0|1d3902a9-5bc2-4146-8b5a-dba9d992dec4",
-          ""
-        ],
-        [
-          "solder_mask_bridge|110025000|108600000|01d272a2-ae4e-4397-a0fc-43e17af8d61c|0469b492-40c0-4361-a5fd-d3e95c8f46c0",
-          ""
-        ],
-        [
-          "solder_mask_bridge|110025000|109050000|5b668c16-c0ff-49b5-8a8e-f56d76bbb376|01d272a2-ae4e-4397-a0fc-43e17af8d61c",
-          ""
-        ],
-        [
-          "solder_mask_bridge|110025000|109500000|a5e16784-6815-456d-b219-88d8e22a2285|5b668c16-c0ff-49b5-8a8e-f56d76bbb376",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -842,7 +749,7 @@
     ],
     [
       "285b75df-88b4-4328-84e3-9524aab48e89",
-      "USB-CAN"
+      "USB-CAN1"
     ],
     [
       "173701d7-f398-4eb9-8378-88f17944d65b",
@@ -850,11 +757,11 @@
     ],
     [
       "4ef8679b-7d0c-4776-8ce3-817c4ec1763f",
-      "Can Transiver"
+      "Can Transiver1"
     ],
     [
-      "90c85cbd-0f83-4bab-9a58-f576d03aa82a",
-      "Can Transiver1"
+      "123861be-12cf-4f46-8a91-96f3bcc4c1b2",
+      "Can Transiver2"
     ],
     [
       "5c90feeb-24b4-4351-a3fd-4dbcb45d386c",
@@ -865,8 +772,8 @@
       "USB HUB"
     ],
     [
-      "661cefeb-0067-4098-9659-2f5f60e5a8f3",
-      "USB-CAN1"
+      "da547b57-4958-45d2-ad62-8e5792b89704",
+      "USB-CAN2"
     ],
     [
       "ddd125ab-d3f0-4627-8bf0-c5c0a9168cb7",
@@ -885,8 +792,12 @@
       "Panel USB"
     ],
     [
-      "084f5268-da4d-42c1-ab4c-8df67e35e1fc",
-      "CAN pwr sw"
+      "71ae450f-a4bd-4880-9787-8812936436b7",
+      "Power_SW2"
+    ],
+    [
+      "d44ce990-7fbb-466c-ac90-147a272b02a8",
+      "Power_SW1"
     ],
     [
       "6c9e1246-7a51-4576-9d1b-0ddaad503291",
@@ -899,6 +810,18 @@
     [
       "36130b4e-f3f8-4933-bdbd-696c66fc050c",
       "LDO"
+    ],
+    [
+      "629768f5-c05e-489b-876d-047d64b4ba76",
+      "USB_MUX"
+    ],
+    [
+      "c6a1e51f-d4b4-48aa-84be-01f4c3eed7fc",
+      "Power_SW"
+    ],
+    [
+      "7bcfb2cb-df9d-4108-a0b7-d929a076515e",
+      "RPI_AUX_USB_IN"
     ]
   ],
   "text_variables": {}
